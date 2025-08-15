@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/admin">Admin Dashboard</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <h1 class="mb-4">Admin Dashboard</h1>
+                <div class="row mb-4">
+                    <div class="col-md-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Total Categories</h5>
+                                <p class="display-6 fw-bold">{{ categories|length }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Add New Category</h5>
+                                <form method="post" action="/admin/add_category" class="d-flex gap-2 justify-content-center">
+                                    <input type="text" name="category" class="form-control" placeholder="New Category" required style="max-width: 180px;">
+                                    <button type="submit" class="btn btn-primary">Add</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Quick Actions</h5>
+                                <a href="/shop" class="btn btn-outline-dark btn-sm">View Shop</a>
+                                <a href="/" class="btn btn-outline-dark btn-sm ms-2">Home</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="mt-5 mb-3">Categories</h2>
+                <table class="table table-bordered table-hover bg-white">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Category</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for cat in categories %}
+                        <tr>
+                            <td class="align-middle fw-semibold">{{ cat }}</td>
+                            <td>
+                                <form method="post" action="/admin/delete_category/{{ cat }}" style="display:inline;">
+                                    <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                                </form>
+                                <a href="/admin/category/{{ cat }}" class="btn btn-secondary btn-sm ms-2">Manage Products</a>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

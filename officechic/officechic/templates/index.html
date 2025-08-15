@@ -1,0 +1,1587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office chic | Premium Women's Office Wear</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ===== Global Variables & Reset ===== */
+        :root {
+            --navy: #0a1a2f;
+            --navy-light: #1a2a3f;
+            --charcoal: #222831;
+            --gold: #d4af37;
+            --gold-light: #e8c874;
+            --cream: #f8f5f0;
+            --gray: #e0e0e0;
+            --gray-dark: #888;
+            --white: #ffffff;
+            --black: #222;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            --shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+            color: var(--black);
+            background: var(--cream);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+            color: var(--navy);
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--gold);
+            margin: 25px auto;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+            color: var(--gray-dark);
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: 0;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            color: var(--navy);
+        }
+
+        .btn:hover:before {
+            left: 100%;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* ===== Header ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 25px 0;
+            transition: var(--transition);
+            background: var(--charcoal);
+            color: var(--white);
+        }
+
+        header.scrolled {
+            background: var(--charcoal);
+            padding: 15px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 2px;
+            z-index: 1001;
+        }
+
+        header.scrolled .logo {
+            color: var(--navy);
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 40px;
+            position: relative;
+        }
+
+        nav ul li a {
+            color: var(--white);
+            font-weight: 500;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav ul li a.active, nav ul li a:hover {
+            color: var(--gold);
+        }
+
+        header.scrolled nav ul li a {
+            color: var(--navy);
+        }
+
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-actions a {
+            color: var(--white);
+            margin-left: 25px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        header.scrolled .nav-actions a {
+            color: var(--navy);
+        }
+
+        .nav-actions a:hover {
+            color: var(--gold);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        header.scrolled .mobile-menu-btn {
+            color: var(--navy);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            height: 100vh;
+            min-height: 800px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            overflow: hidden;
+            background: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+        }
+
+        .hero-video-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 26, 47, 0.25); /* lighter overlay for clearer image */
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .hero-title {
+            font-size: 4.5rem;
+            margin-bottom: 30px;
+            line-height: 1.2;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-text {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+        }
+
+        .scroll-down {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--white);
+            font-size: 1.5rem;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0) translateX(-50%);
+            }
+            40% {
+                transform: translateY(-20px) translateX(-50%);
+            }
+            60% {
+                transform: translateY(-10px) translateX(-50%);
+            }
+        }
+
+        /* ===== Welcome Section ===== */
+        .welcome {
+            background: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .welcome-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .welcome-img {
+            position: relative;
+            height: 600px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .welcome-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .welcome-img:before {
+            content: '';
+            position: absolute;
+            top: -30px;
+            left: -30px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--gold);
+            z-index: -1;
+        }
+
+        .welcome-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--navy);
+        }
+
+        .welcome-content p {
+            margin-bottom: 30px;
+            color: var(--gray-dark);
+        }
+
+        .welcome-features {
+            margin-top: 40px;
+        }
+
+        .feature-item {
+            display: flex;
+            margin-bottom: 25px;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gold);
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--navy);
+        }
+
+        /* ===== Collections Section ===== */
+        .collections {
+            background: var(--cream);
+        }
+
+        .collections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .collection-card {
+            position: relative;
+            height: 500px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .collection-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .collection-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .collection-card:hover .collection-img {
+            transform: scale(1.05);
+        }
+
+        .collection-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 40px;
+            background: linear-gradient(to top, rgba(10, 26, 47, 0.9), transparent);
+            color: var(--white);
+        }
+
+        .collection-overlay h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .collection-overlay p {
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        /* ===== Featured Products ===== */
+        .featured-products {
+            background: var(--white);
+        }
+
+        .products-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 50px;
+            gap: 15px;
+        }
+
+        .filter-btn {
+            background: none;
+            border: none;
+            padding: 10px 25px;
+            font-weight: 600;
+            color: var(--gray-dark);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .filter-btn:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            color: var(--navy);
+        }
+
+        .filter-btn.active:after, .filter-btn:hover:after {
+            width: 100%;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 5px 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 1;
+        }
+
+        .product-img {
+            height: 350px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+
+        .product-actions {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-actions {
+            opacity: 1;
+        }
+
+        .product-actions a {
+            width: 40px;
+            height: 40px;
+            background: var(--white);
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 5px;
+            transition: var(--transition);
+        }
+
+        .product-actions a:hover {
+            background: var(--gold);
+            color: var(--white);
+        }
+
+        .product-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .product-category {
+            color: var(--gold);
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--navy);
+        }
+
+        .product-price {
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: var(--gray-dark);
+            margin-right: 10px;
+            font-weight: 400;
+        }
+
+        /* ===== About Section ===== */
+        .about {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .about .section-title {
+            color: var(--white);
+        }
+
+        .about .section-title:after {
+            background: var(--gold);
+        }
+
+        .about .section-subtitle {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img {
+            position: relative;
+            height: 600px;
+        }
+
+        .about-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-img:before {
+            content: '';
+            position: absolute;
+            top: -30px;
+            right: -30px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--gold);
+            z-index: -1;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--white);
+        }
+
+        .about-content p {
+            margin-bottom: 30px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .stat-item p {
+            font-size: 1rem;
+            color: var(--white);
+            opacity: 0.8;
+        }
+
+        /* ===== Testimonials ===== */
+        .testimonials {
+            background: var(--cream);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-slider {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .testimonial-slide {
+            text-align: center;
+            padding: 0 20px;
+            display: none;
+        }
+
+        .testimonial-slide.active {
+            display: block;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .testimonial-text {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--navy);
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .testimonial-text:before, .testimonial-text:after {
+            content: '"';
+            font-size: 3rem;
+            color: var(--gold);
+            opacity: 0.3;
+            position: absolute;
+        }
+
+        .testimonial-text:before {
+            top: -20px;
+            left: -30px;
+        }
+
+        .testimonial-text:after {
+            bottom: -40px;
+            right: -30px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .author-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 20px;
+        }
+
+        .author-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 1.2rem;
+            color: var(--navy);
+            margin-bottom: 5px;
+            text-align: left;
+        }
+
+        .author-info p {
+            color: var(--gray-dark);
+            text-align: left;
+        }
+
+        .slider-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            background: var(--gray);
+            border-radius: 50%;
+            margin: 0 8px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-dot.active {
+            background: var(--gold);
+            transform: scale(1.2);
+        }
+
+        /* ===== CTA Section ===== */
+        .cta {
+            background: linear-gradient(rgba(10, 26, 47, 0.8), rgba(10, 26, 47, 0.8)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 150px 0;
+        }
+
+        .cta h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 50px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 100px 0 0;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 50px;
+            margin-bottom: 70px;
+        }
+
+        .footer-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-col h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        .footer-col p {
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: var(--white);
+            opacity: 0.8;
+            transition: var(--transition);
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .footer-links a:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+            padding-left: 25px;
+        }
+
+        .footer-links a:hover:before {
+            opacity: 1;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            color: var(--navy);
+            transform: translateY(-5px);
+        }
+
+        .newsletter-form {
+            margin-top: 20px;
+            position: relative;
+        }
+
+        .newsletter-form input {
+            width: 100%;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: var(--white);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .newsletter-form input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .newsletter-form button {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            background: none;
+            border: none;
+            color: var(--gold);
+            padding: 0 15px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 30px 0;
+            text-align: center;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* ===== Responsive Styles ===== */
+        @media (max-width: 1200px) {
+            .hero-title {
+                font-size: 4rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .section {
+                padding: 90px 0;
+            }
+
+            .welcome-container, .about-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .welcome-img, .about-img {
+                height: 500px;
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-title {
+                font-size: 3.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 70px 0;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            nav {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                width: 80%;
+                height: 100vh;
+                background: var(--navy);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: var(--transition);
+                z-index: 1000;
+            }
+
+            nav.active {
+                left: 0;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 15px 0;
+            }
+
+            nav ul li a {
+                font-size: 1.2rem;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .hero-text {
+                font-size: 1rem;
+            }
+
+            .products-filter {
+                flex-wrap: wrap;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+
+            .cta h2 {
+                font-size: 2.2rem;
+            }
+
+            .cta p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="/" class="logo">Office Chic<span>.</span></a>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="/" class="active">Home</a></li>
+                    <!-- <li><a href="#collections">Collections</a></li> -->
+                    <li><a href="/shop">Shop</a></li>
+                    <li><a href="/about.html">About Us</a></li>
+                    <li><a href="/contactus.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                    <form id="searchForm" style="display:inline-block; position:relative;">
+                        <input type="text" id="searchInput" name="q" placeholder="Search..." style="display:none; position:absolute; right:45px; top:0; padding:5px 10px; border-radius:4px; border:1px solid #ccc; min-width:150px; z-index:1002;">
+                        <button type="button" id="searchBtn" style="background:none; border:none; color:inherit; cursor:pointer;">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                <a href="/profile"><i class="fas fa-user"></i></a>
+                <a href="/cart"><i class="fas fa-cart-plus"></i></a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="{{ url_for('static', filename='images/banner.png') }}" alt="Hero Banner" class="hero-video-bg" id="heroBanner" />
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">New Collection 2025</span>
+                <h1 class="hero-title">Redefining Professional Office chic</h1>
+                <p class="hero-text">Discover our curated selection of premium office wear that blends sophistication with comfort, designed for the modern professional woman.</p>
+                <div class="hero-btns">
+                    <a href="#collections" class="btn">Explore Collections</a>
+                    <a href="/shop" class="btn btn-outline">Shop Now</a>
+                </div>
+            </div>
+        </div>
+        <a href="#welcome" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome section" id="welcome">
+        <div class="container">
+            <h2 class="section-title">Welcome to Office chic</h2>
+            <p class="section-subtitle">Where professional style meets unparalleled craftsmanship for the modern woman</p>
+            
+            <div class="welcome-container">
+                <div class="welcome-img">
+                    <img src="{{ url_for('static', filename='images/suit1.jpg') }}" alt="Suit 1 Collection">
+                </div>
+                
+                <div class="welcome-content">
+                    <h2>Designed for Your Professional Journey</h2>
+                    <p>At Office chic, we understand that your wardrobe is an extension of your professional identity. Our collections are meticulously crafted to empower women in the workplace with confidence and style.</p>
+                    <p>Each piece is designed with attention to detail, premium fabrics, and timeless silhouettes that transition seamlessly from boardroom meetings to after-work engagements.</p>
+                    
+                    <div class="welcome-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Premium Quality</h4>
+                                <p>Only the finest materials sourced from ethical suppliers worldwide</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-ruler-combined"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Perfect Fit</h4>
+                                <p>Tailored cuts designed specifically for the female form</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Sustainable Fashion</h4>
+                                <p>Eco-friendly production processes with minimal environmental impact</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections section" id="collections">
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            <p class="section-subtitle">Curated selections for every professional occasion</p>
+            
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <img src="{{ url_for('static', filename='images/dress8.jpg') }}" alt="Executive Collection" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Executive Collection</h3>
+                        <p>Power suits and statement pieces for leadership roles</p>
+                        <!-- <a href="#" class="btn btn-outline">View Collection</a> -->
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <img src="{{ url_for('static', filename='images/suit3.jpg') }}" alt="Business Casual" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Business Casual</h3>
+                        <p>Polished yet relaxed styles for creative workspaces</p>
+                        <!-- <a href="#" class="btn btn-outline">View Collection</a> -->
+                    </div>
+                </div>
+                
+                <div class="collection-card">
+                    <img src="{{ url_for('static', filename='images/suit4.jpg') }}" alt="Boardroom Essentials" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Boardroom Essentials</h3>
+                        <p>Timeless pieces for high-stakes meetings</p>
+                        <!-- <a href="#" class="btn btn-outline">View Collection</a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products section" id="shop">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Our best selling items this season</p>
+            
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="suits">Suits</button>
+                <button class="filter-btn" data-filter="dresses">Dresses</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Suits -->
+                <div class="product-card" data-category="suits">
+                    <span class="product-badge">Bestseller</span>
+                    <div class="product-img">
+                        <img src="{{ url_for('static', filename='images/suit1.jpg') }}" alt="Suit 1">
+                        <div class="product-actions">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fas fa-eye"></i></a>
+                            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Suits</span>
+                        <h3 class="product-title">Classic Suit 1</h3>
+                        <div class="product-price">
+                            <span class="price">Ksh1009.99</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="suits">
+                    <div class="product-img">
+                        <img src="{{ url_for('static', filename='images/suit3.jpg') }}" alt="Suit 3">
+                        <div class="product-actions">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fas fa-eye"></i></a>
+                            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Suits</span>
+                        <h3 class="product-title">Classic Suit 3</h3>
+                        <div class="product-price">
+                            <span class="price">Ksh1209.99</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dresses -->
+                <div class="product-card" data-category="dresses">
+                    <div class="product-img">
+                        <img src="{{ url_for('static', filename='images/dress6.jpg') }}" alt="Dress 1">
+                        <div class="product-actions">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fas fa-eye"></i></a>
+                            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Dresses</span>
+                        <h3 class="product-title">Elegant Dress 1</h3>
+                        <div class="product-price">
+                            <span class="price">Ksh999.99</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="dresses">
+                    <div class="product-img">
+                        <img src="{{ url_for('static', filename='images/dress2.jpg') }}" alt="Dress 2">
+                        <div class="product-actions">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fas fa-eye"></i></a>
+                            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Dresses</span>
+                        <h3 class="product-title">Elegant Dress 2</h3>
+                        <div class="product-price">
+                            <span class="price">Ksh1099.99</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="dresses">
+                    <div class="product-img">
+                        <img src="{{ url_for('static', filename='images/dress3.jpg') }}" alt="Dress 3">
+                        <div class="product-actions">
+                            <a href="#"><i class="fas fa-heart"></i></a>
+                            <a href="#"><i class="fas fa-eye"></i></a>
+                            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Dresses</span>
+                        <h3 class="product-title">Elegant Dress 3</h3>
+                        <div class="product-price">
+                            <span class="price">Ksh1199.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section-title">Our Story</h2>
+            <p class="section-subtitle">The journey of Office chic and our commitment to excellence</p>
+            
+            <div class="about-container">
+                <div class="about-content">
+                    <h2>Redefining Professional Fashion Since 2017</h2>
+                    <p>Founded by fashion industry veteran Pauline Hansen,Office chic began with a simple mission: to create office wear that celebrates the power and femininity of professional women.</p>
+                    <p>It started as a small boutique in Meru Town and has grown into countrywide recognized brand, known for its impeccable tailoring, sustainable practices, and commitment to empowering women in the workplace.</p>
+                    <p>Each piece in our collection is designed with the modern professional in mind, blending timeless elegance with contemporary style to create looks that are both powerful and feminine.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>8+</h3>
+                            <p>Years in Business</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10K+</h3>
+                            <p>Satisfied Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Ethically Sourced</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Customer Support</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-img">
+                    <img src="{{ url_for('static', filename='images/story.jpg') }}" alt="Our Story">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- CTA Section -->
+    <section class="cta section">
+        <div class="container">
+            <h2>Ready to Elevate Your Professional Wardrobe?</h2>
+            <p>Join thousands of empowered women who trust Office chic for their office wear needs. Sign up today and receive 15% off your first order.</p>
+            <a href="shop.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Office chic</h3>
+                    <p>Premium office wear designed for the modern professional woman. Combining elegance, comfort, and power in every stitch.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <!-- <li><a href="#collections">Collections</a></li> -->
+                        <li><a href="/shop">Shop</a></li>
+                        <li><a href="contactus.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="/profile">My Account</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates, access to exclusive deals, and style tips for the professional woman.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Office chic. All Rights Reserved. | Designed with <i class="fas fa-heart"></i> for powerful women everywhere</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            header.classList.toggle('scrolled', window.scrollY > 100);
+        });
+        
+        // Testimonial Slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.testimonial-slide');
+        const dots = document.querySelectorAll('.slider-dot');
+        
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+        
+        dots.forEach(dot => {
+            dot.addEventListener('click', function() {
+                showSlide(parseInt(this.getAttribute('data-slide')));
+            });
+        });
+        
+        // Auto slide change
+        setInterval(() => {
+            showSlide(currentSlide + 1);
+        }, 5000);
+        
+        // Product Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                productCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Video Fallback
+        const heroVideo = document.getElementById('heroVideo');
+        
+        // Check if video is playing (some mobile browsers don't autoplay)
+        setTimeout(() => {
+            if (heroVideo.paused) {
+                // Replace with fallback image
+                heroVideo.style.display = 'none';
+                document.querySelector('.hero').style.background = 'url("https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80") center/cover no-repeat';
+            }
+        }, 1000);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (mainNav.classList.contains('active')) {
+                        mainNav.classList.remove('active');
+                        mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                }
+            });
+        });
+
+         // Search Button Functionality
+        const searchBtn = document.getElementById('searchBtn');
+        const searchInput = document.getElementById('searchInput');
+        const searchForm = document.getElementById('searchForm');
+
+        searchBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (searchInput.style.display === 'none' || searchInput.style.display === '') {
+                searchInput.style.display = 'block';
+                searchInput.focus();
+            } else {
+                // If input is visible and has value, submit
+                if (searchInput.value.trim() !== '') {
+                    window.location.href = '/shop?q=' + encodeURIComponent(searchInput.value.trim());
+                } else {
+                    searchInput.style.display = 'none';
+                }
+            }
+        });
+
+        searchInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (searchInput.value.trim() !== '') {
+                    window.location.href = '/shop?q=' + encodeURIComponent(searchInput.value.trim());
+                }
+            } else if (e.key === 'Escape') {
+                searchInput.style.display = 'none';
+            }
+        });
+    </script>
+
+       
+</body>
+</html>

@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}Login | Office Chic{% endblock %}
+{% block head %}
+<style>
+    .login-container { width: 100%; max-width: 400px; margin: 100px auto 40px auto; background: #fff; box-shadow: 0 5px 20px rgba(0,0,0,0.07); padding: 40px; border-radius: 8px; }
+    h2 { text-align: center; margin-bottom: 30px; color: #0a1a2f; }
+    .form-group { margin-bottom: 20px; }
+    label { display: block; margin-bottom: 8px; color: #0a1a2f; }
+    input { width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 4px; font-size: 1rem; }
+    .btn { width: 100%; padding: 12px; background: #d4af37; color: #0a1a2f; border: none; border-radius: 0; font-weight: 600; cursor: pointer; transition: 0.3s; margin-top: 10px; }
+    .btn:hover { background: #e8c874; }
+    .links { text-align: center; margin-top: 20px; }
+    .links a { color: #0a1a2f; text-decoration: underline; margin: 0 10px; }
+</style>
+{% endblock %}
+{% block content %}
+    <div class="login-container">
+        <h2>Login</h2>
+        <form method="post">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+        </form>
+        <div class="links">
+            <a href="#">Forgot Password?</a>
+            <a href="/register">Register</a>
+        </div>
+    </div>
+{% endblock %}

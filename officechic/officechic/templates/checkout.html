@@ -1,0 +1,75 @@
+
+{% extends 'base.html' %}
+{% block title %}Checkout | Office Chic{% endblock %}
+{% block head %}
+<style>
+    .checkout-container { width: 90%; max-width: 900px; margin: 40px auto; background: #fff; box-shadow: 0 5px 20px rgba(0,0,0,0.07); padding: 40px; border-radius: 8px; }
+    h2 { text-align: center; margin-bottom: 30px; color: #0a1a2f; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+    th, td { padding: 15px; text-align: left; border-bottom: 1px solid #e0e0e0; }
+    th { background: #f8f5f0; color: #0a1a2f; }
+    .cart-img { width: 60px; height: 60px; object-fit: cover; border-radius: 6px; }
+    .btn { padding: 10px 25px; background: #d4af37; color: #0a1a2f; border: none; border-radius: 0; font-weight: 600; cursor: pointer; transition: 0.3s; }
+    .btn:hover { background: #e8c874; }
+    .total { font-size: 1.2rem; font-weight: 700; text-align: right; margin-bottom: 30px; color: #0a1a2f; }
+    .empty { text-align: center; color: #888; margin: 40px 0; }
+    .checkout-form { margin-top: 30px; }
+    .form-group { margin-bottom: 20px; }
+    label { display: block; margin-bottom: 8px; color: #0a1a2f; }
+    input { width: 100%; padding: 12px; border: 1px solid #e0e0e0; border-radius: 4px; font-size: 1rem; }
+</style>
+{% endblock %}
+{% block content %}
+    <div class="checkout-container" style="margin-top:40px;">
+        <h2>Checkout</h2>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <div class="alert alert-{{ category }}" style="margin-bottom:20px; color: #fff; background: #d4af37; padding: 10px; border-radius: 4px;">{{ message }}</div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+        {% if cart_items %}
+        <table style="width:100%; border-collapse: collapse; margin-bottom: 30px;">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Image</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in cart_items %}
+                <tr>
+                    <td>{{ item.product.name }}</td>
+                    <td><img src="{{ url_for('static', filename='images/' + (item.product.image if item.product.image else 'default.jpg')) }}" class="cart-img" alt="{{ item.product.name }}" style="width:60px; height:60px; object-fit:cover; border-radius:6px;"></td>
+                    <td>Ksh {{ item.product.price }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>Ksh {{ item.product.price * item.quantity }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <div class="total" style="font-size:1.2rem; font-weight:700; text-align:right; margin-bottom:30px; color:#0a1a2f;">Total: Ksh {{ total }}</div>
+        <form class="checkout-form" method="post" action="/checkout" style="margin-top:30px;">
+            <div class="form-group" style="margin-bottom:20px;">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required style="width:100%; padding:12px; border:1px solid #e0e0e0; border-radius:4px; font-size:1rem;">
+            </div>
+            <div class="form-group" style="margin-bottom:20px;">
+                <label for="address">Delivery Address</label>
+                <input type="text" id="address" name="address" required style="width:100%; padding:12px; border:1px solid #e0e0e0; border-radius:4px; font-size:1rem;">
+            </div>
+            <div class="form-group" style="margin-bottom:20px;">
+                <label for="phone">Phone Number (for M-Pesa)</label>
+                <input type="text" id="phone" name="phone" required style="width:100%; padding:12px; border:1px solid #e0e0e0; border-radius:4px; font-size:1rem;">
+            </div>
+            <button type="submit" class="btn">Pay with M-Pesa</button>
+        </form>
+        {% else %}
+        <div class="empty" style="text-align:center; color:#888; margin:40px 0;">Your cart is empty.</div>
+        {% endif %}
+    </div>
+{% endblock %}
